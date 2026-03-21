@@ -1,2 +1,1 @@
-Hello GitHub
-New change
+Branch 1 change
